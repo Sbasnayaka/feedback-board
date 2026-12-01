@@ -1,5 +1,5 @@
 import { supabase } from '@/lib/supabase'
-import FeedbackForm from './components/FeedbackForm'
+import FeedbackForm from '@/app/components/FeedbackForm'
 
 // This is an async Server Component
 export default async function Home() {
